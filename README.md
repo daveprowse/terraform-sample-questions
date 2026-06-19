@@ -4,7 +4,7 @@ A hands-on Terraform lab demonstrating key concepts covered in the **Terraform 0
 
 ©️ Dave Prowse
 
-📺 **Watch the video:** [INSERT YOUTUBE LINK HERE]
+📺 **Watch the video:** https://youtu.be/9E8T3C4-R1A
 
 📄 **Free Terraform 004 Cram Sheet & Sample Questions:** https://prowse.tech/terraform-cramsheet
 

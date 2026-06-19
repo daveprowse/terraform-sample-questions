@@ -2,7 +2,7 @@
 
 A hands-on lab covering all 5 question topics.
 
-See the corresponding YouTube video with 5 sample questions here.
+See the corresponding YouTube video with 5 sample questions here: https://youtu.be/9E8T3C4-R1A
 
 ©️ Dave Prowse
 
